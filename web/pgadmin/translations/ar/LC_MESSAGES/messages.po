@@ -331,7 +331,7 @@ msgstr "فشل التحقق من الرمز"
 
 #: pgadmin/authenticate/mfa/authenticator.py:200
 msgid "TOTP Authenticator registered successfully for authentication."
-msgstr "تم تسجيل مصادقة TOTP بنجاح."
+msgstr "تم تسجيل أداة مصادقة TOTP بنجاح لاستخدامها في المصادقة."
 
 #: pgadmin/authenticate/mfa/email.py:71 pgadmin/authenticate/mfa/email.py:187
 msgid "Not accessible"
@@ -545,7 +545,7 @@ msgstr "إظهار نوع بيانات العمود؟"
 
 #: pgadmin/browser/register_browser_preferences.py:41
 msgid "If turned off, then the data types of the columns will not be displayed alongside their column names."
-msgstr "في حال إيقاف هذا الخيار، لن تُعرض أنواع بيانات الأعمدة بجانب أسماء أعمدتها."
+msgstr "في حال إيقاف هذا الخيار، لن تُعرَض أنواع بيانات الأعمدة بجانب أسمائها."
 
 #: pgadmin/browser/register_browser_preferences.py:48
 msgid "Show template databases?"
@@ -661,7 +661,7 @@ msgstr "مستكشف الكائنات"
 
 #: pgadmin/browser/register_browser_preferences.py:180
 msgid "Toggle Object Explorer"
-msgstr "تبديل مستكشف الكائنات"
+msgstr "تبديل إظهار مستكشف الكائنات وإخفائه"
 
 #: pgadmin/browser/register_browser_preferences.py:195
 msgid "Tabbed panel backward"
@@ -673,7 +673,7 @@ msgstr "إغلاق لوحة التبويب"
 
 #: pgadmin/browser/register_browser_preferences.py:225
 msgid "Tabbed panel forward"
-msgstr "اللوحة المبوّبة للأمام"
+msgstr "الانتقال إلى اللوحة المبوّبة التالية"
 
 #: pgadmin/browser/register_browser_preferences.py:241
 msgid "File main menu"
@@ -934,7 +934,7 @@ msgstr "حجم الخط المستخدم في مربعات نص SQL والمحر
 
 #: pgadmin/browser/register_editor_preferences.py:221
 msgid "Font ligatures?"
-msgstr "روابط الخط (Ligatures)؟"
+msgstr "وصل الحروف في الخط (Ligatures)؟"
 
 #: pgadmin/browser/register_editor_preferences.py:224
 msgid "If set to true, ligatures will be enabled in SQL text boxes and editors provided the configured font family supports them."
@@ -1096,7 +1096,7 @@ msgstr "يمكن للمسؤول فقط مشاركة خادم."
 
 #: pgadmin/browser/server_groups/servers/__init__.py:148
 msgid "Free-text password exec commands are not allowed in server mode; choose one of the commands configured by the administrator."
-msgstr "أوامر تنفيذ كلمة المرور بنص حر غير مسموح بها في وضع الخادم؛ اختر أحد الأوامر التي هيأها المسؤول."
+msgstr "لا يُسمح بإدخال أوامر مخصّصة لجلب كلمة المرور في وضع الخادم؛ اختر أحد الأوامر التي أعدّها المسؤول."
 
 #: pgadmin/browser/server_groups/servers/__init__.py:155
 msgid "Only a user of a shared server can inherit the password exec command from its owner."
@@ -1104,7 +1104,7 @@ msgstr "يمكن لمستخدم خادم مشترك فقط وراثة أمر ت�
 
 #: pgadmin/browser/server_groups/servers/__init__.py:162
 msgid "The password exec command is not one of those configured by the administrator."
-msgstr "أمر تنفيذ كلمة المرور ليس من الأوامر التي هيأها المسؤول."
+msgstr "أمر جلب كلمة المرور ليس من الأوامر التي أعدّها المسؤول."
 
 #: pgadmin/browser/server_groups/servers/__init__.py:292 pgadmin/browser/server_groups/servers/__init__.py:1364 pgadmin/browser/server_groups/servers/pgd_replication_groups/pgd_replication_servers/__init__.py:46 pgadmin/browser/server_groups/servers/pgd_replication_groups/pgd_replication_servers/static/js/pgd_replication_servers.js:22
 msgid "Servers"
@@ -1258,7 +1258,7 @@ msgstr "تم إيقاف إعادة تشغيل WAL مؤقتًا"
 
 #: pgadmin/browser/server_groups/servers/__init__.py:2310
 msgid "WAL replay resumed"
-msgstr "تم استئناف إعادة تشغيل WAL"
+msgstr "تم استئناف تطبيق سجلات WAL"
 
 #: pgadmin/browser/server_groups/servers/__init__.py:2316 pgadmin/browser/server_groups/servers/__init__.py:2371
 msgid "Please connect to the server."
@@ -1871,7 +1871,7 @@ msgstr "تعطيل"
 
 #: pgadmin/browser/server_groups/servers/databases/event_triggers/static/js/event_trigger.ui.js:75
 msgid "Replica"
-msgstr "النسخة المتماثلة"
+msgstr "وضع النسخ المتماثل"
 
 #: pgadmin/browser/server_groups/servers/databases/event_triggers/static/js/event_trigger.ui.js:76
 msgid "Always"
@@ -2131,7 +2131,7 @@ msgstr "دالة المعالج"
 
 #: pgadmin/browser/server_groups/servers/databases/languages/static/js/language.ui.js:143 pgadmin/browser/server_groups/servers/databases/languages/static/js/language.ui.js:169
 msgid "Inline function"
-msgstr "الدالة المضمّنة"
+msgstr "دالة معالجة الشيفرة المضمّنة"
 
 #: pgadmin/browser/server_groups/servers/databases/languages/static/js/language.ui.js:172 pgadmin/browser/server_groups/servers/databases/languages/static/js/language.ui.js:203
 msgid "Validator function"
@@ -2143,27 +2143,27 @@ msgstr "لا يمكن أن تكون دالة المعالج فارغة."
 
 #: pgadmin/browser/server_groups/servers/databases/publications/__init__.py:50 pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.js:23 pgadmin/tools/backup/static/js/backup.ui.js:269 pgadmin/tools/restore/static/js/restore.ui.js:209
 msgid "Publications"
-msgstr "عمليات النشر"
+msgstr "منشورات النسخ المتماثل"
 
 #: pgadmin/browser/server_groups/servers/databases/publications/__init__.py:169
 msgid "Could not find the publication information."
-msgstr "تعذر العثور على معلومات النشر."
+msgstr "تعذر العثور على معلومات منشور النسخ المتماثل."
 
 #: pgadmin/browser/server_groups/servers/databases/publications/__init__.py:337
 msgid "Could not find the specified publication."
-msgstr "تعذر العثور على النشر المحدد."
+msgstr "تعذر العثور على منشور النسخ المتماثل المحدد."
 
 #: pgadmin/browser/server_groups/servers/databases/publications/__init__.py:566
 msgid "Publication dropped"
-msgstr "تم حذف النشر"
+msgstr "تم حذف منشور النسخ المتماثل"
 
 #: pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.js:37 pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:181 pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:185
 msgid "Publication"
-msgstr "النشر"
+msgstr "منشور النسخ المتماثل"
 
 #: pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.js:57 pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.js:63 pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.js:69
 msgid "Publication..."
-msgstr "النشر..."
+msgstr "منشور النسخ المتماثل..."
 
 #: pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.ui.js:21 pgadmin/browser/server_groups/servers/databases/schemas/tables/compound_triggers/static/js/compound_trigger.ui.js:31 pgadmin/browser/server_groups/servers/databases/schemas/tables/triggers/static/js/trigger.ui.js:51
 msgid "INSERT"
@@ -2230,7 +2230,7 @@ msgstr "الجدول فقط؟"
 
 #: pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.ui.js:279
 msgid "If ONLY is specified before the table name, only that table is added to the publication. If ONLY is not specified, the table and all its descendant tables (if any) are added."
-msgstr "إذا حُدد ONLY قبل اسم الجدول، يُضاف ذلك الجدول فقط إلى النشر. وإذا لم يُحدد ONLY، يُضاف الجدول وجميع الجداول المتفرعة منه (إن وجدت)."
+msgstr "إذا حُدد ONLY قبل اسم الجدول، يُضاف ذلك الجدول فقط إلى منشور النسخ المتماثل. وإذا لم يُحدد ONLY، يُضاف الجدول وجميع الجداول المتفرعة منه (إن وجدت)."
 
 #: pgadmin/browser/server_groups/servers/databases/publications/static/js/publication.ui.js:281
 msgid "Tables in Schema"
@@ -2326,7 +2326,7 @@ msgstr "الدالة النهائية"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:111 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:145
 msgid "Final function modify"
-msgstr "تعديل الدالة النهائية"
+msgstr "كيفية تعديل الدالة النهائية لحالة التجميع"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:116 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:150
 msgid "Pass extra arguments to final function"
@@ -2338,7 +2338,7 @@ msgstr "الشرط الابتدائي"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:126 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:131 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:136 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:141 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:146 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:151 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:155 pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:160
 msgid "Moving Options"
-msgstr "خيارات الحركة"
+msgstr "خيارات التجميع ضمن نافذة متحركة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/aggregates/static/js/aggregate.ui.js:154
 msgid "Inverse function"
@@ -2645,7 +2645,7 @@ msgstr "موروث من"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/foreign_tables/static/js/foreign_table.ui.js:458 pgadmin/browser/server_groups/servers/databases/schemas/tables/columns/static/js/column.ui.js:411 pgadmin/browser/server_groups/servers/databases/schemas/types/static/js/type.ui.js:913 pgadmin/browser/server_groups/servers/databases/schemas/types/static/js/type.ui.js:1103 pgadmin/browser/server_groups/servers/databases/schemas/types/static/js/type.ui.js:1424
 msgid "Scale"
-msgstr "المقياس"
+msgstr "عدد المنازل العشرية"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/foreign_tables/static/js/foreign_table.ui.js:492 pgadmin/browser/server_groups/servers/databases/schemas/statistics/__init__.py:55 pgadmin/browser/server_groups/servers/databases/schemas/statistics/static/js/statistics.js:26 pgadmin/browser/server_groups/servers/databases/schemas/statistics/static/js/statistics.js:42 pgadmin/browser/server_groups/servers/databases/schemas/statistics/templates/statistics/sql/default/coll_stats.sql:3 pgadmin/browser/server_groups/servers/databases/schemas/tables/columns/static/js/column.ui.js:479 pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.ui.js:240 pgadmin/browser/templates/browser/js/messages.js:33 pgadmin/misc/statistics/static/js/Statistics.jsx:56 pgadmin/static/js/BrowserComponent.jsx:65 pgadmin/static/js/Explain/index.jsx:577 pgadmin/tools/backup/static/js/backup.ui.js:341 pgadmin/tools/restore/static/js/restore.ui.js:273
 msgid "Statistics"
@@ -2941,7 +2941,7 @@ msgstr "تعذر العثور على الدالة في قاعدة البيانا
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/__init__.py:1221
 msgid "Adding a new IN/INOUT/VARIADIC argument to an existing function/procedure is not supported, as PostgreSQL would create a separate, overloaded routine rather than replacing this one. Please create a new function/procedure instead."
-msgstr "لا تُدعَم إضافة وسيط IN/INOUT/VARIADIC جديد إلى دالة أو إجراء موجود، لأن PostgreSQL سينشئ دالة أو إجراءً منفصلًا بالاسم نفسه وبتوقيع مختلف بدلًا من استبدال الموجود. يُرجى إنشاء دالة أو إجراء جديد."
+msgstr "لا تُدعَم إضافة وسيط IN/INOUT/VARIADIC جديد إلى دالة أو إجراء موجود، لأن PostgreSQL سينشئ كائنًا منفصلًا، سواء أكان دالة أم إجراءً، بالاسم نفسه وبتوقيع مختلف بدلًا من استبدال الكائن الموجود. يُرجى إنشاء دالة جديدة أو إجراء جديد."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/__init__.py:1229
 msgid "Adding a new OUT argument to an existing function/procedure is not supported, as it would change the shape of the returned row. Please create a new function/procedure instead."
@@ -3025,11 +3025,11 @@ msgstr "صارمة؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/static/js/function.ui.js:356 pgadmin/browser/server_groups/servers/databases/schemas/functions/static/js/trigger_function.ui.js:196
 msgid "Security of definer?"
-msgstr "أمان صاحب التعريف؟"
+msgstr "التنفيذ بصلاحيات مُعرِّف الدالة؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/static/js/function.ui.js:362 pgadmin/browser/server_groups/servers/databases/schemas/functions/static/js/trigger_function.ui.js:200
 msgid "Window?"
-msgstr "نافذة؟"
+msgstr "دالة نافذة؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/static/js/function.ui.js:366 pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:400
 msgid "Parallel"
@@ -3210,7 +3210,7 @@ msgstr "الترويسة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/packages/static/js/package.ui.js:107 pgadmin/browser/server_groups/servers/databases/schemas/packages/static/js/package.ui.js:126
 msgid "Updating the package header definition may remove its existing body."
-msgstr "قد يؤدي تحديث تعريف ترويسة الحزمة إلى إزالة نصها الحالي."
+msgstr "قد يؤدي تحديث تعريف ترويسة الحزمة إلى إزالة جسم الحزمة الحالي."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/packages/static/js/package.ui.js:109 pgadmin/browser/server_groups/servers/databases/schemas/packages/static/js/package.ui.js:128 pgadmin/browser/server_groups/servers/databases/schemas/views/static/js/mview.ui.js:186
 msgid "Do you want to continue?"
@@ -3218,7 +3218,7 @@ msgstr "هل تريد المتابعة؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/packages/static/js/package.ui.js:119
 msgid "Body"
-msgstr "النص"
+msgstr "جسم الحزمة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/packages/static/js/package.ui.js:152
 msgid "Header cannot be empty."
@@ -3282,7 +3282,7 @@ msgstr "دوري"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/sequences/static/js/sequence.ui.js:160 pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:265 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:921
 msgid "Unlogged?"
-msgstr "غير مسجّل؟"
+msgstr "دون تسجيل التغييرات في سجل الكتابة المسبقة (WAL)؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/sequences/static/js/sequence.ui.js:164
 msgid "Owned By"
@@ -3310,7 +3310,7 @@ msgstr "الكتل المقروءة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/sequences/templates/sequences/sql/default/coll_stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/sequences/templates/sequences/sql/default/stats.sql:3 pgadmin/browser/server_groups/servers/databases/templates/databases/sql/default/stats.sql:8
 msgid "Blocks hit"
-msgstr "إصابات الكتل"
+msgstr "مرات العثور على الكتل في الذاكرة المؤقتة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/static/js/catalog.js:33
 msgid "Catalog"
@@ -3334,7 +3334,7 @@ msgstr "مخطط نظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/static/js/schema.ui.js:61 pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:261
 msgid "Default TABLE privileges"
-msgstr "صلاحيات TABLE الافتراضية"
+msgstr "الصلاحيات الافتراضية للجداول"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/static/js/schema.ui.js:64 pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:264
 msgid "Default SEQUENCE privileges"
@@ -3342,7 +3342,7 @@ msgstr "صلاحيات SEQUENCE الافتراضية"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/static/js/schema.ui.js:67 pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:267
 msgid "Default FUNCTION privileges"
-msgstr "صلاحيات FUNCTION الافتراضية"
+msgstr "الصلاحيات الافتراضية للدوال"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/static/js/schema.ui.js:70 pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:270
 msgid "Default TYPE privileges"
@@ -3432,7 +3432,7 @@ msgstr "التعابير"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/statistics/static/js/statistics.ui.js:180
 msgid "Enter one or more SQL expressions, separated by commas, each in parentheses unless it is a function call. The list is passed to the server as entered."
-msgstr "أدخل تعبير SQL واحدًا أو أكثر، مفصولة بفواصل، وكل تعبير بين قوسين ما لم يكن استدعاء دالة. تُمرَّر القائمة إلى الخادم كما أُدخلت."
+msgstr "أدخل تعبير SQL واحدًا أو أكثر، وافصل بين التعبيرات بفواصل. ضع كل تعبير بين قوسين ما لم يكن استدعاء دالة. تُمرَّر القائمة إلى الخادم كما أُدخلت."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/statistics/static/js/statistics.ui.js:184
 msgid "Statistics target"
@@ -3528,7 +3528,7 @@ msgstr "مرادف عام"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/synonyms/static/js/synonym.ui.js:62 pgadmin/browser/server_groups/servers/databases/schemas/views/static/js/view.js:55
 msgid "View"
-msgstr "العرض"
+msgstr "طريقة العرض"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/synonyms/static/js/synonym.ui.js:65
 msgid "Target schema"
@@ -3540,7 +3540,7 @@ msgstr "الكائن الهدف"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/synonyms/static/js/synonym.ui.js:103
 msgid "System synonym?"
-msgstr "مرادف نظام؟"
+msgstr "هل هذا مرادف تابع للنظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/__init__.py:392
 msgid "Could not find the table."
@@ -3745,7 +3745,7 @@ msgstr "تعطيل المُشغِّل المركب"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/compound_triggers/static/js/compound_trigger.ui.js:110 pgadmin/browser/server_groups/servers/databases/schemas/tables/rules/static/js/rule.ui.js:77 pgadmin/browser/server_groups/servers/databases/schemas/tables/triggers/static/js/trigger.ui.js:208
 msgid "Enable Replica"
-msgstr "تفعيل للنسخة المتماثلة"
+msgstr "تفعيل في وضع النسخ المتماثل"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/compound_triggers/static/js/compound_trigger.ui.js:111 pgadmin/browser/server_groups/servers/databases/schemas/tables/rules/static/js/rule.ui.js:78 pgadmin/browser/server_groups/servers/databases/schemas/tables/triggers/static/js/trigger.ui.js:209
 msgid "Enable Always"
@@ -3761,7 +3761,7 @@ msgstr "الأحداث"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/compound_triggers/static/js/compound_trigger.ui.js:118 pgadmin/browser/server_groups/servers/databases/schemas/tables/triggers/static/js/trigger.ui.js:397
 msgid "When"
-msgstr "متى"
+msgstr "شرط WHEN"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/compound_triggers/static/js/compound_trigger.ui.js:145 pgadmin/browser/server_groups/servers/databases/schemas/tables/triggers/static/js/trigger.ui.js:452
 msgid "System trigger?"
@@ -3883,7 +3883,7 @@ msgstr "تم تحديث قيد التحقق."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/check_constraint/static/js/check_constraint.js:44
 msgid "Check..."
-msgstr "تحقق..."
+msgstr "قيد تحقق..."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/check_constraint/static/js/check_constraint.js:49
 msgid "Validate check constraint"
@@ -3891,7 +3891,7 @@ msgstr "التحقق من صحة قيد التحقق"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/check_constraint/static/js/check_constraint.ui.js:54
 msgid "System check constraint?"
-msgstr "قيد تحقق نظام؟"
+msgstr "هل هذا قيد تحقق تابع للنظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/check_constraint/static/js/check_constraint.ui.js:86
 msgid "Don't validate?"
@@ -3962,7 +3962,7 @@ msgstr "ترتيب NULL"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/exclusion_constraint/static/js/exclusion_constraint.ui.js:266
 msgid "System exclusion constraint?"
-msgstr "قيد استبعاد نظام؟"
+msgstr "هل هذا قيد استبعاد تابع للنظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/exclusion_constraint/static/js/exclusion_constraint.ui.js:279 pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/primary_key.ui.js:171 pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/unique_constraint.ui.js:171 pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.ui.js:443 pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:181 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:560 pgadmin/browser/server_groups/servers/databases/schemas/views/static/js/mview.ui.js:83 pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:134 pgadmin/browser/server_groups/servers/tablespaces/static/js/tablespace.js:43
 msgid "Tablespace"
@@ -4076,7 +4076,7 @@ msgstr "الجدول المُشار إليه"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/foreign_key/static/js/foreign_key.ui.js:207
 msgid "System foreign key?"
-msgstr "مفتاح أجنبي نظام؟"
+msgstr "هل هذا مفتاح أجنبي تابع للنظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/foreign_key/static/js/foreign_key.ui.js:238
 msgid "Match type"
@@ -4161,7 +4161,7 @@ msgstr "تعذر العثور على القيد في الجدول."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/primary_key.ui.js:63 pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/unique_constraint.ui.js:63
 msgid "System primary key?"
-msgstr "مفتاح أساسي نظام؟"
+msgstr "هل هذا مفتاح أساسي تابع للنظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/primary_key.ui.js:188 pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/unique_constraint.ui.js:188 pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.js:45
 msgid "Index"
@@ -4178,7 +4178,7 @@ msgstr "يُرجى تحديد أعمدة لـ %s."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/constraints/index_constraint/static/js/unique_constraint.ui.js:256 pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.ui.js:556
 msgid "NULLs not distinct?"
-msgstr "NULL غير مميزة؟"
+msgstr "هل تُعامل قيم NULL على أنها متساوية؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/__init__.py:59 pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.js:27
 msgid "Indexes"
@@ -4298,7 +4298,7 @@ msgstr "أساسي؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.ui.js:590
 msgid "System index?"
-msgstr "فهرس نظام؟"
+msgstr "هل هذا فهرس تابع للنظام؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/indexes/static/js/index.ui.js:593
 msgid "Concurrent build?"
@@ -4427,7 +4427,7 @@ msgstr "عدد الجداول الموروثة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:228 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:901 pgadmin/browser/server_groups/servers/databases/schemas/views/static/js/mview.ui.js:110
 msgid "Toast tuple target"
-msgstr "هدف صفوف TOAST"
+msgstr "الحجم المستهدف للصف مع TOAST"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:233 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:906
 msgid "Parallel workers"
@@ -4439,11 +4439,11 @@ msgstr "يحتوي على OIDs؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:283 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:939
 msgid "Rows (estimated)"
-msgstr "الصفوف (تقديري)"
+msgstr "عدد الصفوف (تقديري)"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:287 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:943
 msgid "Rows (counted)"
-msgstr "الصفوف (محتسب)"
+msgstr "عدد الصفوف (فعلي)"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/partitions/static/js/partition.ui.js:299 pgadmin/browser/server_groups/servers/databases/schemas/tables/static/js/table.ui.js:955
 msgid "Is inherited?"
@@ -4619,7 +4619,7 @@ msgstr "With check: "
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/row_security_policies/static/js/row_security_policy.ui.js:101
 msgid "This expression will be used in INSERT and UPDATE queries against the table if row level security is enabled. Only rows for which the expression evaluates to true will be allowed. An error will be thrown if the expression evaluates to false or null for any of the records inserted or any of the records that result from the update."
-msgstr "سيُستخدم هذا التعبير في استعلامات INSERT وUPDATE على الجدول إذا كان أمان مستوى الصف مفعّلًا. لن يُسمح إلا بالصفوف التي يُقيَّم التعبير لها إلى true. وسيُطلق خطأ إذا قُيِّم التعبير إلى false أو null لأي من السجلات المُدرجة أو أي من السجلات الناتجة عن التحديث."
+msgstr "سيُستخدم هذا التعبير في استعلامات INSERT وUPDATE على الجدول إذا كان أمان مستوى الصف مفعّلًا. لن يُسمح إلا بالصفوف التي يُرجع التعبير لها القيمة true. سيحدث خطأ إذا أرجع التعبير القيمة false أو null لأي صف مُدرج أو ناتج عن التحديث."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/rules/__init__.py:463
 msgid "Rule dropped"
@@ -4827,7 +4827,7 @@ msgstr "القيم الأكثر شيوعًا"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/17_plus/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/default/stats.sql:6
 msgid "Most common frequencies"
-msgstr "الترددات الأكثر شيوعًا"
+msgstr "معدلات تكرار القيم الأكثر شيوعًا"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/17_plus/stats.sql:7 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/default/stats.sql:7
 msgid "Histogram bounds"
@@ -4847,7 +4847,7 @@ msgstr "ترددات العناصر الأكثر شيوعًا"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/17_plus/stats.sql:11 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/default/stats.sql:11
 msgid "Histogram element count"
-msgstr "عدد عناصر المدرج التكراري"
+msgstr "المدرج التكراري لأعداد عناصر المصفوفات"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/17_plus/stats.sql:12
 msgid "Histogram range values"
@@ -4855,7 +4855,7 @@ msgstr "قيم نطاق المدرج التكراري"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/17_plus/stats.sql:13
 msgid "Empty fraction range"
-msgstr "نطاق الكسر الفارغ"
+msgstr "نسبة قيم النطاق الفارغة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/columns/sql/17_plus/stats.sql:14
 msgid "Histogram bounds range"
@@ -4867,11 +4867,11 @@ msgstr "عمليات مسح الفهرس"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/16_plus/stats.sql:3 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/default/stats.sql:3 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/16_plus/stats.sql:3 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/default/stats.sql:3 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/coll_stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/stats.sql:3 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/default/coll_stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/default/stats.sql:3
 msgid "Index tuples read"
-msgstr "الصفوف المقروءة من الفهرس"
+msgstr "إدخالات الفهرس المقروءة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/16_plus/stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/default/stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/16_plus/stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/default/stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/coll_stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/default/coll_stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/default/stats.sql:4 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:5
 msgid "Index tuples fetched"
-msgstr "الصفوف المجلوبة من الفهرس"
+msgstr "صفوف الجدول المجلوبة باستخدام الفهرس"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/16_plus/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/default/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/16_plus/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/default/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/default/stats.sql:5 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:14 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:14 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:14 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:14
 msgid "Index blocks read"
@@ -4879,7 +4879,7 @@ msgstr "كتل الفهرس المقروءة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/16_plus/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/default/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/16_plus/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/default/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/default/stats.sql:6 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:15 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:15 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:15 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:15
 msgid "Index blocks hit"
-msgstr "إصابات كتل الفهرس"
+msgstr "مرات العثور على كتل الفهرس في الذاكرة المؤقتة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/exclusion_constraint/sql/16_plus/stats.sql:8 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/index_constraint/sql/16_plus/stats.sql:8 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/coll_stats.sql:7 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/indexes/sql/16_plus/stats.sql:8
 msgid "Last index scan"
@@ -4999,7 +4999,7 @@ msgstr "كتل الكومة المقروءة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:13 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:13 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:13 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:13
 msgid "Heap blocks hit"
-msgstr "إصابات كتل الكومة"
+msgstr "مرات العثور على كتل الكومة في الذاكرة المؤقتة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:16 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:16 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:16 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:16
 msgid "Toast blocks read"
@@ -5007,7 +5007,7 @@ msgstr "كتل Toast المقروءة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:17 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:17 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:17 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:17
 msgid "Toast blocks hit"
-msgstr "إصابات كتل Toast"
+msgstr "مرات العثور على كتل TOAST في الذاكرة المؤقتة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:18 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:18 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:18 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:18
 msgid "Toast index blocks read"
@@ -5015,7 +5015,7 @@ msgstr "كتل فهرس Toast المقروءة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:19 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:19 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:19 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:19
 msgid "Toast index blocks hit"
-msgstr "إصابات كتل فهرس Toast"
+msgstr "مرات العثور على كتل فهرس TOAST في الذاكرة المؤقتة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/16_plus/stats.sql:29 pgadmin/browser/server_groups/servers/databases/schemas/tables/templates/tables/sql/default/stats.sql:28 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/pg/default/sql/stats.sql:28 pgadmin/browser/server_groups/servers/databases/schemas/views/templates/mviews/ppas/default/sql/stats.sql:28
 msgid "Toast table size"
@@ -5095,7 +5095,7 @@ msgstr "لا يمكن أن تكون دالة المُشغِّل فارغة."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/pg/macros/catalogs.sql:17 pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/pg/macros/catalogs.sql:25 pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/ppas/macros/catalogs.sql:21 pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/ppas/macros/catalogs.sql:30
 msgid "PostgreSQL Catalog"
-msgstr "فهرس PostgreSQL"
+msgstr "كتالوج PostgreSQL"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/pg/macros/catalogs.sql:18 pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/pg/macros/catalogs.sql:26 pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/ppas/macros/catalogs.sql:22 pgadmin/browser/server_groups/servers/databases/schemas/templates/catalog/ppas/macros/catalogs.sql:31
 msgid "pgAgent Job Scheduler"
@@ -5205,7 +5205,7 @@ msgstr "دالة التحليل"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/types/static/js/type.ui.js:669
 msgid "Subscript function"
-msgstr "دالة الاشتراك"
+msgstr "دالة الوصول بالعناصر عبر الفهرسة"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/types/static/js/type.ui.js:678
 msgid "Internal length"
@@ -5476,7 +5476,7 @@ msgstr "حاجز أمان؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/views/static/js/view.ui.js:193
 msgid "Security invoker?"
-msgstr "مستدعٍ آمن؟"
+msgstr "استخدام صلاحيات المستدعي؟"
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/views/static/js/view.ui.js:197
 msgid "Check options"
@@ -5610,7 +5610,7 @@ msgstr "مزوّد اللغة المحلية"
 
 #: pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:186
 msgid "Character type"
-msgstr "نوع المحارف"
+msgstr "تصنيف المحارف"
 
 #: pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:199
 msgid "ICU Locale"
@@ -5626,7 +5626,7 @@ msgstr "قواعد ICU"
 
 #: pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:230
 msgid "Builtin Locale"
-msgstr "اللغة المحلية المضمّنة"
+msgstr "الإعدادات الإقليمية المضمّنة"
 
 #: pgadmin/browser/server_groups/servers/databases/static/js/database.ui.js:244 pgadmin/browser/server_groups/servers/roles/static/js/role.ui.js:133
 msgid "Connection limit"
@@ -5690,7 +5690,7 @@ msgstr "الاشتراك..."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.js:106
 msgid "Publication fetched successfully."
-msgstr "تم جلب النشر بنجاح."
+msgstr "تم جلب المنشور بنجاح."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.js:111
 msgid "Check connection?"
@@ -5778,7 +5778,7 @@ msgstr "نسخ البيانات؟"
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:302 pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:310
 msgid "Specifies whether the existing data in the publications that are being subscribed to should be copied once the replication starts."
-msgstr "يحدد ما إذا كان يجب نسخ البيانات الموجودة في عمليات النشر المشترك بها مرة واحدة عند بدء النسخ المتماثل."
+msgstr "يحدد ما إذا كان ينبغي نسخ البيانات الموجودة في المنشورات التي يشملها الاشتراك مرة واحدة عند بدء النسخ المتماثل."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:314
 msgid "Create slot?"
@@ -5790,7 +5790,7 @@ msgstr "يحدد ما إذا كان على الأمر إنشاء فتحة الن
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:335
 msgid "Specifies whether the subscription should be actively replicating, or whether it should be just set up but not started yet."
-msgstr "يحدد ما إذا كان على الاشتراك أن ينسخ بنشاط، أم أن يُهيَّأ فقط دون أن يبدأ بعد."
+msgstr "يحدد ما إذا كان الاشتراك سيجري النسخ المتماثل فعليًا أم سيُهيَّأ فقط دون بدء النسخ المتماثل بعد."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:339
 msgid "Refresh publication?"
@@ -5870,7 +5870,7 @@ msgstr "كلمة المرور مطلوبة؟"
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:463
 msgid "Specifies whether connections to the publisher made as a result of this subscription must use password authentication. Only superusers can set this value to false."
-msgstr "يحدد ما إذا كان يجب أن تستخدم الاتصالات بالناشر الناتجة عن هذا الاشتراك مصادقة بكلمة المرور. لا يمكن إلا للمشرفين العامين ضبط هذه القيمة على false."
+msgstr "يحدد ما إذا كان يجب استخدام المصادقة بكلمة المرور في الاتصالات بالناشر التي ينشئها هذا الاشتراك. لا يمكن ضبط هذه القيمة على false إلا لمستخدمي PostgreSQL ذوي صلاحية SUPERUSER."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:467 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:31 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:31
 msgid "Origin"
@@ -5910,7 +5910,7 @@ msgstr "يجب تحديد المنفذ."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:518
 msgid "Publication must be specified."
-msgstr "يجب تحديد النشر."
+msgstr "يجب تحديد المنشور."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/templates/subscriptions/sql/default/stats.sql:2
 msgid "Subscription name"
@@ -6028,7 +6028,7 @@ msgstr "الحد الأقصى للنُسخ"
 
 #: pgadmin/browser/server_groups/servers/pg_timetable/static/js/pgt_chain.ui.js:52
 msgid "Number of instances (clients) this chain can run in parallel. Leave blank for no limit."
-msgstr "عدد النُسخ (العملاء) التي يمكن لهذه السلسلة تشغيلها بالتوازي. اتركه فارغًا لعدم وضع حد."
+msgstr "عدد العملاء الذين يمكنهم تشغيل هذه السلسلة بالتوازي. اترك الحقل فارغًا إذا أردت عدم فرض حد."
 
 #: pgadmin/browser/server_groups/servers/pg_timetable/static/js/pgt_chain.ui.js:55
 msgid "Timeout (ms)"
@@ -6427,7 +6427,7 @@ msgstr "النتيجة"
 
 #: pgadmin/browser/server_groups/servers/pgd_replication_groups/__init__.py:49 pgadmin/browser/server_groups/servers/pgd_replication_groups/static/js/pgd_replication_groups.js:22
 msgid "PGD Replication Groups"
-msgstr "مجموعات نسخ PGD المتماثل"
+msgstr "مجموعات النسخ المتماثل في PGD"
 
 #: pgadmin/browser/server_groups/servers/pgd_replication_groups/__init__.py:276 pgadmin/browser/server_groups/servers/pgd_replication_groups/pgd_replication_servers/__init__.py:268 pgadmin/browser/server_groups/servers/replica_nodes/__init__.py:280
 msgid "Could not find the Replication Node."
@@ -6515,7 +6515,7 @@ msgstr "تأخر الكتابة"
 
 #: pgadmin/browser/server_groups/servers/replica_nodes/static/js/replica_node.ui.js:62 pgadmin/dashboard/static/js/Replication/LogReplication.jsx:73 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:79 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:67
 msgid "Flush Lag"
-msgstr "تأخر التفريغ"
+msgstr "تأخر تثبيت سجل WAL على القرص"
 
 #: pgadmin/browser/server_groups/servers/replica_nodes/static/js/replica_node.ui.js:66 pgadmin/dashboard/static/js/Replication/LogReplication.jsx:81 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:83 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:71
 msgid "Replay Lag"
@@ -7060,7 +7060,7 @@ msgstr "يمكنه تسجيل الدخول؟"
 
 #: pgadmin/browser/server_groups/servers/roles/static/js/role.ui.js:144
 msgid "Superuser?"
-msgstr "مشرف عام؟"
+msgstr "مستخدم فائق الصلاحيات؟"
 
 #: pgadmin/browser/server_groups/servers/roles/static/js/role.ui.js:153
 msgid "Create roles?"
@@ -7182,7 +7182,7 @@ msgstr "الخيار"
 
 #: pgadmin/browser/server_groups/servers/static/js/privilege.ui.js:46
 msgid "Grantee"
-msgstr "المُنح له"
+msgstr "الممنوح له"
 
 #: pgadmin/browser/server_groups/servers/static/js/privilege.ui.js:76
 msgid "Grantor"
@@ -7265,7 +7265,7 @@ msgstr "إيقاف إعادة تشغيل WAL مؤقتًا"
 
 #: pgadmin/browser/server_groups/servers/static/js/server.js:142
 msgid "Please select a connected database as a Super user and run in Recovery mode to Pause Replay of WAL."
-msgstr "يُرجى اختيار قاعدة بيانات متصلة بصفة مشرف عام وتعمل في وضع الاسترداد لإيقاف إعادة تشغيل WAL مؤقتًا."
+msgstr "يُرجى اختيار قاعدة بيانات تتصل بها بصفتك مستخدمًا فائق الصلاحيات، على أن يكون الخادم في وضع الاسترداد، لإيقاف إعادة تطبيق سجلات WAL مؤقتًا."
 
 #: pgadmin/browser/server_groups/servers/static/js/server.js:147
 msgid "Resume Replay of WAL"
@@ -7273,7 +7273,7 @@ msgstr "استئناف إعادة تشغيل WAL"
 
 #: pgadmin/browser/server_groups/servers/static/js/server.js:149
 msgid "Please select a connected database as a Super user and run in Recovery mode to Resume Replay of WAL."
-msgstr "يُرجى اختيار قاعدة بيانات متصلة بصفة مشرف عام وتعمل في وضع الاسترداد لاستئناف إعادة تشغيل WAL."
+msgstr "يُرجى اختيار قاعدة بيانات تتصل بها بصفتك مستخدمًا فائق الصلاحيات، على أن يكون الخادم في وضع الاسترداد، لاستئناف إعادة تطبيق سجلات WAL."
 
 #: pgadmin/browser/server_groups/servers/static/js/server.js:154
 msgid "Clear Saved Password"
@@ -7610,7 +7610,7 @@ msgstr "تقييد قاعدة البيانات"
 
 #: pgadmin/browser/server_groups/servers/static/js/server.ui.js:614 pgadmin/browser/server_groups/servers/static/js/server.ui.js:621
 msgid "Password exec command"
-msgstr "أمر تنفيذ كلمة المرور"
+msgstr "أمر الحصول على كلمة المرور"
 
 #: pgadmin/browser/server_groups/servers/static/js/server.ui.js:618
 msgid "The server hostname, port, and username can be passed as variables by using the placeholders %HOSTNAME%, %PORT%, and %USERNAME%, which will be replaced with the corresponding server connection information."
@@ -7626,7 +7626,7 @@ msgstr "يُختار الأمر من بين الأوامر التي هيّأها
 
 #: pgadmin/browser/server_groups/servers/static/js/server.ui.js:641
 msgid "Password exec expiration (seconds)"
-msgstr "انتهاء صلاحية تنفيذ كلمة المرور (بالثواني)"
+msgstr "مدة صلاحية كلمة المرور الناتجة عن الأمر (بالثواني)"
 
 #: pgadmin/browser/server_groups/servers/static/js/server.ui.js:655
 msgid "Prepare threshold"
@@ -7834,7 +7834,7 @@ msgstr "تسجيل"
 #: pgadmin/browser/static/js/browser.js:305
 #, python-format
 msgid "You are currently running version %s of %s, however the current version is %s."
-msgstr "أنت تستخدم حاليًا الإصدار %s من %s، بينما الإصدار الحالي هو %s."
+msgstr "أنت تستخدم حاليًا الإصدار %s من %s، بينما أحدث إصدار متاح هو %s."
 
 #: pgadmin/browser/static/js/browser.js:307
 #, python-format
@@ -8483,7 +8483,7 @@ msgstr "إغلاق"
 #: pgadmin/browser/templates/browser/upgrade.html:1
 #, python-brace-format
 msgid "You are currently running version {0} of {1}, however the current version is {2}."
-msgstr "أنت تستخدم حاليًا الإصدار {0} من {1}، بينما الإصدار الحالي هو {2}."
+msgstr "أنت تستخدم حاليًا الإصدار {0} من {1}، بينما أحدث إصدار متاح هو {2}."
 
 #: pgadmin/browser/templates/browser/upgrade.html:3
 #, python-brace-format
@@ -8519,7 +8519,7 @@ msgstr "قيمتا الحد الأدنى والحد الأقصى غير صالح
 #: pgadmin/browser/templates/browser/js/messages.js:30
 #, python-format
 msgid "'%s' must be greater than or equal to %s."
-msgstr "يجب أن تكون '%s' أكبر من أو تساوي %s."
+msgstr "يجب ألا تقل قيمة '%s' عن %s."
 
 #: pgadmin/browser/templates/browser/js/messages.js:31
 #, python-format
@@ -8712,7 +8712,7 @@ msgstr "يُرجى الاتصال بـ {0} المحدد لعرض الرسم ال
 
 #: pgadmin/dashboard/static/js/ActiveQuery.ui.js:26
 msgid "Backend type"
-msgstr "نوع الواجهة الخلفية"
+msgstr "نوع عملية الخادم"
 
 #: pgadmin/dashboard/static/js/ActiveQuery.ui.js:32 pgadmin/dashboard/static/js/ActiveQuery.ui.js:40 pgadmin/dashboard/static/js/ActiveQuery.ui.js:48 pgadmin/dashboard/static/js/ActiveQuery.ui.js:57 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:24 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:28 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:32 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:36 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:40 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:44 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:48 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:52 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:56 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:60 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:64 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:24 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:28 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:32 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:36 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:40 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:44 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:48 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:52 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:56 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:60 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:64 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:68 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:72 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:76 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:80 pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:84 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:24 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:28 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:32 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:36 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:40 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:44 pgadmin/dashboard/static/js/Replication/schema_ui/replication_slots.ui.js:48 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:24 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:28 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:32 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:36 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:40 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:44 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:48 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:52 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:56 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:60 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:64 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:68 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:72 pgadmin/dashboard/static/js/Replication/schema_ui/replication_stats.ui.js:76 pgadmin/dashboard/static/js/ServerLog.ui.js:30 pgadmin/dashboard/static/js/ServerLog.ui.js:38 pgadmin/dashboard/static/js/ServerLog.ui.js:45
 msgid "Details"
@@ -8800,11 +8800,11 @@ msgstr "الذاكرة"
 
 #: pgadmin/dashboard/static/js/Dashboard.jsx:349
 msgid "You cannot cancel background worker processes."
-msgstr "لا يمكنك إلغاء عمليات العمل الخلفية."
+msgstr "لا يمكنك إلغاء عمليات العاملين في الخلفية."
 
 #: pgadmin/dashboard/static/js/Dashboard.jsx:351
 msgid "You cannot terminate background worker processes."
-msgstr "لا يمكنك إنهاء عمليات العمل الخلفية."
+msgstr "لا يمكنك إنهاء عمليات العاملين في الخلفية."
 
 #: pgadmin/dashboard/static/js/Dashboard.jsx:364
 msgid "You are not allowed to cancel the main active session."
@@ -9108,15 +9108,15 @@ msgstr "تأخر الكتابة"
 
 #: pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:79
 msgid "Flush lag"
-msgstr "تأخر التفريغ"
+msgstr "تأخر تثبيت سجل WAL على القرص"
 
 #: pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:87
 msgid "Replay lag"
-msgstr "تأخر إعادة التشغيل"
+msgstr "تأخر تطبيق سجل WAL"
 
 #: pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:134
 msgid "Replay timestamp"
-msgstr "الطابع الزمني لإعادة التشغيل"
+msgstr "الطابع الزمني لتطبيق سجل WAL"
 
 #: pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:145 pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:203
 msgid "Node"
@@ -9168,7 +9168,7 @@ msgstr "تأخر النسخ المتماثل (الحجم)"
 
 #: pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:427
 msgid "Cluster nodes"
-msgstr "عقد المجموعة"
+msgstr "عقد العنقود"
 
 #: pgadmin/dashboard/static/js/Replication/PGDReplication.jsx:439
 msgid "Raft status"
@@ -9196,19 +9196,19 @@ msgstr "LSN الاستلام"
 
 #: pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:51
 msgid "Receive Commit LSN"
-msgstr "LSN اعتماد الاستلام"
+msgstr "رقم LSN لسجل تثبيت المعاملة المستلَم"
 
 #: pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:55
 msgid "Last Replay LSN"
-msgstr "LSN آخر إعادة تشغيل"
+msgstr "رقم LSN لآخر تطبيق لسجل WAL"
 
 #: pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:59
 msgid "Last Flush LSN"
-msgstr "LSN آخر تفريغ"
+msgstr "رقم LSN لآخر تثبيت لسجل WAL على القرص"
 
 #: pgadmin/dashboard/static/js/Replication/schema_ui/pgd_incoming.ui.js:63
 msgid "Replay Timestamp"
-msgstr "الطابع الزمني لإعادة التشغيل"
+msgstr "الطابع الزمني لتطبيق سجل WAL"
 
 #: pgadmin/dashboard/static/js/Replication/schema_ui/pgd_outgoing.ui.js:27
 msgid "Target DB"
@@ -9400,7 +9400,7 @@ msgstr "clock_speed_hz"
 
 #: pgadmin/dashboard/static/js/SystemStats/Summary.jsx:151
 msgid "L1 dcache size"
-msgstr "حجم ذاكرة L1 للبيانات المؤقتة"
+msgstr "حجم ذاكرة التخزين المؤقت للبيانات من المستوى L1"
 
 #: pgadmin/dashboard/static/js/SystemStats/Summary.jsx:151
 msgid "l1dcache_size"
@@ -9408,7 +9408,7 @@ msgstr "l1dcache_size"
 
 #: pgadmin/dashboard/static/js/SystemStats/Summary.jsx:152
 msgid "L1 icache size"
-msgstr "حجم ذاكرة L1 للتعليمات المؤقتة"
+msgstr "حجم ذاكرة التخزين المؤقت للتعليمات من المستوى L1"
 
 #: pgadmin/dashboard/static/js/SystemStats/Summary.jsx:152
 msgid "l1icache_size"
@@ -9456,7 +9456,7 @@ msgstr "المعاملات"
 
 #: pgadmin/dashboard/templates/dashboard/sql/default/dashboard_stats.sql:20
 msgid "Commits"
-msgstr "عمليات الإيداع (Commits)"
+msgstr "عمليات تثبيت المعاملات (Commits)"
 
 #: pgadmin/dashboard/templates/dashboard/sql/default/dashboard_stats.sql:21
 msgid "Rollbacks"
@@ -9488,7 +9488,7 @@ msgstr "القراءات"
 
 #: pgadmin/dashboard/templates/dashboard/sql/default/dashboard_stats.sql:55
 msgid "Hits"
-msgstr "الإصابات"
+msgstr "مرات العثور على الكتل في ذاكرة التخزين المؤقت"
 
 #: pgadmin/dashboard/templates/dashboard/sql/default/system_statistics.sql:22
 msgid "Process"
@@ -9580,7 +9580,7 @@ msgstr "النموذج"
 
 #: pgadmin/llm/__init__.py:159
 msgid "The Anthropic model to use. Models are loaded dynamically from your API key. You can also type a custom model name. Leave empty to use the default (Claude Sonnet 4)."
-msgstr "نموذج Anthropic المراد استخدامه. يتم تحميل النماذج ديناميكيًا من مفتاح API الخاص بك. يمكنك أيضًا كتابة اسم نموذج مخصص. اتركه فارغًا لاستخدام القيمة الافتراضية (Claude Sonnet 4)."
+msgstr "نموذج Anthropic المراد استخدامه. تُحمَّل قائمة النماذج المتاحة ديناميكيًا باستخدام مفتاح API الخاص بك. يمكنك أيضًا كتابة اسم نموذج مخصص. اترك الحقل فارغًا لاستخدام النموذج الافتراضي (Claude Sonnet 4)."
 
 #: pgadmin/llm/__init__.py:167 pgadmin/llm/__init__.py:231 pgadmin/llm/__init__.py:275 pgadmin/llm/__init__.py:321
 msgid "Select or type a model name..."
@@ -9596,7 +9596,7 @@ msgstr "مسار ملف يحتوي على مفتاح OpenAI API الخاص بك.
 
 #: pgadmin/llm/__init__.py:223
 msgid "The OpenAI model to use. Models are loaded dynamically from your API key. You can also type a custom model name. Leave empty to use the default (GPT-4o)."
-msgstr "نموذج OpenAI المراد استخدامه. يتم تحميل النماذج ديناميكيًا من مفتاح API الخاص بك. يمكنك أيضًا كتابة اسم نموذج مخصص. اتركه فارغًا لاستخدام القيمة الافتراضية (GPT-4o)."
+msgstr "نموذج OpenAI المراد استخدامه. تُحمَّل قائمة النماذج المتاحة ديناميكيًا باستخدام مفتاح API الخاص بك. يمكنك أيضًا كتابة اسم نموذج مخصص. اترك الحقل فارغًا لاستخدام النموذج الافتراضي (GPT-4o)."
 
 #: pgadmin/llm/__init__.py:252
 msgid "URL for the Ollama API endpoint (e.g., http://localhost:11434)."
@@ -9909,7 +9909,7 @@ msgstr "إذا تم الضبط على True، يمكن تنزيل البيانا�
 
 #: pgadmin/misc/__init__.py:348
 msgid "Invalid binary path."
-msgstr "مسار ثنائي غير صالح."
+msgstr "مسار الملف التنفيذي غير صالح."
 
 #: pgadmin/misc/bgprocess/processes.py:48
 msgid "Could not find a process with the specified ID."
@@ -10086,7 +10086,7 @@ msgstr "لم يتم إنشاء الجلسة بعد."
 
 #: pgadmin/misc/cloud/starfleet/__init__.py:118
 msgid "Not authenticated to pgEdge Starfleet. Go back and verify your API client credentials."
-msgstr "غير مصادَق على pgEdge Starfleet. ارجع وتحقق من بيانات اعتماد عميل API الخاصة بك."
+msgstr "لم تتم المصادقة لدى pgEdge Starfleet. ارجع وتحقق من بيانات اعتماد عميل API الخاصة بك."
 
 #: pgadmin/misc/cloud/starfleet/__init__.py:128 pgadmin/misc/cloud/starfleet/__init__.py:159
 msgid "Unexpected response from pgEdge Starfleet."
@@ -10119,7 +10119,7 @@ msgstr "بيانات الاعتماد"
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:36
 msgid "Instance Specification"
-msgstr "مواصفات النسخة"
+msgstr "مواصفات مثيل الخادم"
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:36
 msgid "Database Details"
@@ -10149,11 +10149,11 @@ msgstr "خطأ أثناء التحقق من بيانات اعتماد السحا
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:286
 msgid "Checking cluster name availability..."
-msgstr "جارٍ التحقق من توفر اسم المجموعة..."
+msgstr "جارٍ التحقق من توفر اسم العنقود..."
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:290
 msgid "Specified cluster name is already used."
-msgstr "اسم المجموعة المحدد مستخدم بالفعل."
+msgstr "اسم العنقود المحدد مستخدم بالفعل."
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:296
 msgid "Error while checking server name availability with Microsoft Azure."
@@ -10161,7 +10161,7 @@ msgstr "خطأ أثناء التحقق من توفر اسم الخادم لدى 
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:325 pgadmin/misc/cloud/static/js/cloud.js:79
 msgid "Deploy Cloud Instance"
-msgstr "نشر نسخة سحابية"
+msgstr "نشر مثيل سحابي"
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:335
 msgid "Select a cloud provider for the PostgreSQL database."
@@ -10169,7 +10169,7 @@ msgstr "اختر مزوّد خدمة سحابية لقاعدة بيانات Post
 
 #: pgadmin/misc/cloud/static/js/CloudWizard.jsx:424
 msgid "Please review the details before creating the cloud instance."
-msgstr "يُرجى مراجعة التفاصيل قبل إنشاء النسخة السحابية."
+msgstr "يُرجى مراجعة التفاصيل قبل إنشاء المثيل السحابي."
 
 #: pgadmin/misc/cloud/static/js/StarfleetPasswordDialog.jsx:59
 msgid "This password was generated by pgEdge Starfleet and will not be shown again in pgAdmin. Copy it now, or save it with the server."
@@ -10205,7 +10205,7 @@ msgstr "السحابة"
 
 #: pgadmin/misc/cloud/static/js/aws.js:208 pgadmin/misc/cloud/static/js/aws_schema.ui.js:38 pgadmin/misc/cloud/static/js/google.js:277
 msgid "Instance name"
-msgstr "اسم النسخة"
+msgstr "اسم المثيل"
 
 #: pgadmin/misc/cloud/static/js/aws.js:209 pgadmin/misc/cloud/static/js/azure.js:322 pgadmin/misc/cloud/static/js/google.js:300
 msgid "Public IP"
@@ -10213,7 +10213,7 @@ msgstr "عنوان IP العام"
 
 #: pgadmin/misc/cloud/static/js/aws.js:214 pgadmin/misc/cloud/static/js/aws_schema.ui.js:213 pgadmin/misc/cloud/static/js/azure.js:309 pgadmin/misc/cloud/static/js/azure_schema.ui.js:361 pgadmin/misc/cloud/static/js/google.js:286 pgadmin/misc/cloud/static/js/google_schema.ui.js:206
 msgid "Instance type"
-msgstr "نوع النسخة"
+msgstr "نوع المثيل"
 
 #: pgadmin/misc/cloud/static/js/aws.js:221 pgadmin/misc/cloud/static/js/aws_schema.ui.js:279 pgadmin/misc/cloud/static/js/azure.js:313 pgadmin/misc/cloud/static/js/google.js:291
 msgid "Allocated storage"
@@ -10241,7 +10241,7 @@ msgstr "نطاق عناوين IP لحركة المرور الواردة المس
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:45 pgadmin/misc/cloud/static/js/azure_schema.ui.js:669 pgadmin/misc/cloud/static/js/google_schema.ui.js:481
 msgid "Version & Instance"
-msgstr "الإصدار والنسخة"
+msgstr "الإصدار والمثيل"
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:55 pgadmin/misc/cloud/static/js/azure_schema.ui.js:681 pgadmin/misc/cloud/static/js/google_schema.ui.js:499
 msgid "Availability"
@@ -10253,7 +10253,7 @@ msgstr "المنطقة"
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:94
 msgid "The cloud instance will be deployed in the selected region."
-msgstr "سيتم نشر النسخة السحابية في المنطقة المحددة."
+msgstr "سيُنشر المثيل السحابي في المنطقة المحددة."
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:96
 msgid "AWS access key"
@@ -10297,7 +10297,7 @@ msgstr "إصدار قاعدة البيانات"
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:205 pgadmin/misc/cloud/static/js/azure_schema.ui.js:343 pgadmin/misc/cloud/static/js/google.js:285 pgadmin/misc/cloud/static/js/google_schema.ui.js:187
 msgid "Instance class"
-msgstr "فئة النسخة"
+msgstr "فئة المثيل"
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:208
 msgid "Standard classes (includes m classes)"
@@ -10309,7 +10309,7 @@ msgstr "الفئات المحسّنة للذاكرة (تشمل فئات r و x)"
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:210
 msgid "Burstable classes (includes t classes)"
-msgstr "الفئات القابلة للانفجار (تشمل فئات t)"
+msgstr "الفئات التي تدعم زيادة الأداء مؤقتًا فوق المستوى الأساسي (تشمل فئات t)"
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:273
 msgid "General Purpose SSD (gp3)"
@@ -10345,7 +10345,7 @@ msgstr "يجب أن تتراوح مساحة التخزين المخصصة بين
 
 #: pgadmin/misc/cloud/static/js/aws_schema.ui.js:339
 msgid "Creates a standby in a different Availability Zone (AZ) to provide data redundancy, eliminate I/O freezes, and minimize latency spikes during system backups."
-msgstr "ينشئ نسخة احتياطية جاهزة في منطقة توافر (AZ) مختلفة لتوفير تكرار البيانات، وإزالة توقفات الإدخال/الإخراج، وتقليل ارتفاعات زمن الاستجابة أثناء النسخ الاحتياطي للنظام."
+msgstr "ينشئ خادمًا احتياطيًا في منطقة توافر (AZ) مختلفة لتوفير تكرار البيانات، ومنع توقف عمليات الإدخال والإخراج، والحد من الارتفاعات المفاجئة في زمن الاستجابة أثناء النسخ الاحتياطي للنظام."
 
 #: pgadmin/misc/cloud/static/js/azure.js:38
 msgid "Microsoft Azure authentication process is in progress. Please wait..."
@@ -10447,7 +10447,7 @@ msgstr "يجب أن يتراوح طول اسم مستخدم المسؤول بي�
 
 #: pgadmin/misc/cloud/static/js/azure_schema.ui.js:512
 msgid "The password must be 8-128 characters long and must contain characters from three of the following categories - English uppercase letters, English lowercase letters, numbers (0-9), and non-alphanumeric characters (!, $, #, %, etc.), and cannot contain all or part of the login name"
-msgstr "يجب أن يتراوح طول كلمة المرور بين 8 و128 حرفًا، وأن تحتوي على أحرف من ثلاث فئات من الفئات التالية: الأحرف الإنجليزية الكبيرة، والأحرف الإنجليزية الصغيرة، والأرقام (0-9)، والأحرف غير الأبجدية الرقمية (!, $, #, %, إلخ.)، وألا تحتوي على اسم تسجيل الدخول كله أو جزءًا منه"
+msgstr "يجب أن يتراوح طول كلمة المرور بين 8 و128 حرفًا، وأن تحتوي على أحرف من ثلاث فئات من الفئات التالية: الأحرف الإنجليزية الكبيرة، والأحرف الإنجليزية الصغيرة، والأرقام (0-9)، والأحرف غير الأبجدية الرقمية (!, $, #, %, إلخ.)، وألا تحتوي على اسم تسجيل الدخول كاملًا أو على أي جزء منه"
 
 #: pgadmin/misc/cloud/static/js/azure_schema.ui.js:539
 msgid "List of IP addresses or range of IP addresses (start IP Address - end IP address) from which inbound traffic should be accepted. Add multiple IP addresses/ranges separated with commas, for example: \"192.168.0.50, 192.168.0.100 -  192.168.0.200\""
@@ -10495,7 +10495,7 @@ msgstr "لا يمكن أن يكون إصدار قاعدة البيانات فا�
 
 #: pgadmin/misc/cloud/static/js/azure_schema.ui.js:717
 msgid "Instance class cannot be empty."
-msgstr "لا يمكن أن تكون فئة النسخة فارغة."
+msgstr "لا يمكن أن تكون فئة المثيل فارغة."
 
 #: pgadmin/misc/cloud/static/js/azure_schema.ui.js:724
 msgid "Instance type cannot be empty."
@@ -10515,7 +10515,7 @@ msgstr "يجب أن يزيد طول الاسم عن حرفين، وألا يحت
 
 #: pgadmin/misc/cloud/static/js/cloud.js:44 pgadmin/misc/cloud/static/js/cloud.js:56
 msgid "Deploy Cloud Instance..."
-msgstr "نشر نسخة سحابية..."
+msgstr "نشر مثيل سحابي..."
 
 #: pgadmin/misc/cloud/static/js/cloud.js:93
 #, python-brace-format
@@ -10663,7 +10663,7 @@ msgstr "عناوين IPv4 أو نطاقات CIDR المسموح لها بالا�
 
 #: pgadmin/misc/cloud/static/js/starfleet_schema.ui.js:104
 msgid "admin (database administrator, not a superuser)"
-msgstr "admin (مسؤول قاعدة البيانات، وليس مشرفًا عامًا)"
+msgstr "admin (مسؤول قاعدة البيانات، وليس مستخدمًا فائق الصلاحيات)"
 
 #: pgadmin/misc/cloud/static/js/starfleet_schema.ui.js:105
 msgid "app (application user)"
@@ -11582,7 +11582,7 @@ msgstr "الصفوف"
 
 #: pgadmin/static/js/Explain/Analysis.jsx:180
 msgid "Loops"
-msgstr "الحلقات"
+msgstr "عدد مرات التنفيذ"
 
 #: pgadmin/static/js/Explain/Analysis.jsx:185
 msgid "Exclusive"
@@ -11955,7 +11955,7 @@ msgstr "المعاينة غير متاحة..."
 
 #: pgadmin/static/js/components/ShortcutTitle.jsx:52
 msgid "Accesskey"
-msgstr "Accesskey"
+msgstr "مفتاح الوصول"
 
 #: pgadmin/static/js/components/ReactCodeMirror/index.jsx:51 pgadmin/tools/sqleditor/static/js/components/sections/QueryHistory.jsx:331
 msgid "Copied!"
@@ -12093,7 +12093,7 @@ msgstr "نسخ كائن احتياطيًا على الخادم '{0}' من قاع
 #: pgadmin/tools/backup/__init__.py:173
 #, python-brace-format
 msgid "Backing up the global objects on the server '{0}'"
-msgstr "نسخ الكائنات العامة احتياطيًا على الخادم '{0}'"
+msgstr "نسخ الكائنات المشتركة على مستوى الخادم '{0}' احتياطيًا"
 
 #: pgadmin/tools/backup/__init__.py:178
 #, python-brace-format
@@ -12118,7 +12118,7 @@ msgstr "معلمة قاعدة البيانات مطلوبة."
 
 #: pgadmin/tools/backup/static/js/backup.js:64 pgadmin/tools/backup/static/js/backup.js:91
 msgid "Backup Globals..."
-msgstr "نسخ الكائنات العامة احتياطيًا..."
+msgstr "نسخ الكائنات المشتركة على مستوى الخادم احتياطيًا..."
 
 #: pgadmin/tools/backup/static/js/backup.js:68
 msgid "Please select any server from the object explorer to take Backup of global objects."
@@ -12203,7 +12203,7 @@ msgstr "كلمات مرور الأدوار"
 
 #: pgadmin/tools/backup/static/js/backup.ui.js:254
 msgid "Unlogged table data"
-msgstr "بيانات الجداول غير المسجّلة"
+msgstr "بيانات الجداول التي لا تُسجَّل تغييراتها في سجل الكتابة المسبقة (WAL)"
 
 #: pgadmin/tools/backup/static/js/backup.ui.js:293
 msgid "Toast compressions"
@@ -12275,7 +12275,7 @@ msgstr "الجدول/الجداول وفروعها"
 
 #: pgadmin/tools/backup/static/js/backup.ui.js:554
 msgid "Table(s) data and children"
-msgstr "بيانات الجدول/الجداول وفروعها"
+msgstr "بيانات الجداول المحددة والجداول التابعة لها"
 
 #: pgadmin/tools/backup/static/js/backup.ui.js:604 pgadmin/tools/backup/static/js/backupGlobal.ui.js:71 pgadmin/tools/import_export/static/js/import_export.ui.js:67 pgadmin/tools/import_export_servers/static/js/import_export_selection.ui.js:38 pgadmin/tools/restore/static/js/restore.ui.js:457
 msgid "Filename"
@@ -12347,7 +12347,7 @@ msgstr "تضمين عبارة IF EXISTS"
 
 #: pgadmin/tools/backup/static/js/backup.ui.js:770
 msgid "Use Column INSERTS"
-msgstr "استخدام Column INSERTS"
+msgstr "استخدام أوامر INSERT التي تحدد أسماء الأعمدة"
 
 #: pgadmin/tools/backup/static/js/backup.ui.js:776
 msgid "Load via partition root"
@@ -12444,7 +12444,7 @@ msgstr "لا يمكن تصحيح الدوال المغلّفة (wrapped) في ED
 
 #: pgadmin/tools/debugger/__init__.py:459
 msgid "An 'edbspl' target with a variadic argument is not supported and cannot be debugged."
-msgstr "هدف 'edbspl' ذو وسيطة متغيرة (variadic) غير مدعوم ولا يمكن تصحيحه."
+msgstr "لا يُدعم تصحيح أخطاء هدف 'edbspl' إذا كان يقبل عددًا متغيرًا من الوسائط."
 
 #: pgadmin/tools/debugger/__init__.py:534 pgadmin/tools/debugger/__init__.py:548
 msgid "Failed to find the pldbgapi extension in this database."
@@ -12456,7 +12456,7 @@ msgstr "مُصحِّح الأخطاء غير مفعّل. يُرجى إنشاء �
 
 #: pgadmin/tools/debugger/__init__.py:734
 msgid "You must be a superuser to set a global breakpoint and perform indirect debugging."
-msgstr "يجب أن تكون مشرفًا عامًا لتعيين نقطة توقف عامة وإجراء التصحيح غير المباشر."
+msgstr "يجب أن تكون مستخدمًا فائق الصلاحيات لتعيين نقطة توقف عامة وإجراء التصحيح غير المباشر."
 
 #: pgadmin/tools/debugger/__init__.py:744
 msgid "Could not fetch debugger plugin information."
@@ -12561,7 +12561,7 @@ msgstr "مسح الكل"
 
 #: pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:166
 msgid "Debugger Aborted"
-msgstr "تم إجهاض المُصحِّح"
+msgstr "تم إنهاء جلسة تصحيح الأخطاء"
 
 #: pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:167
 msgid "Debugger has been aborted. On clicking the ok button, debugger panel will be closed."
@@ -12593,7 +12593,7 @@ msgstr "خطأ أثناء بدء جلسة التصحيح."
 
 #: pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:299 pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:307
 msgid "Error while executing requested debugging information."
-msgstr "خطأ أثناء تنفيذ معلومات التصحيح المطلوبة."
+msgstr "حدث خطأ أثناء تنفيذ طلب تصحيح الأخطاء."
 
 #: pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:332
 msgid "Error while selecting frame."
@@ -12745,7 +12745,7 @@ msgstr "إظهار تفاصيل أكثر/أقل"
 
 #: pgadmin/tools/erd/__init__.py:363
 msgid "Zoom to fit"
-msgstr "ملاءمة التكبير"
+msgstr "ملاءمة المخطط لمساحة العرض"
 
 #: pgadmin/tools/erd/__init__.py:417 pgadmin/tools/erd/__init__.py:483
 msgid "SQL With DROP Table"
@@ -13385,7 +13385,7 @@ msgstr "فرض الاقتباس للأعمدة..."
 
 #: pgadmin/tools/import_export/static/js/import_export.ui.js:353
 msgid "Forces quoting to be used for all non-NULL values in each specified column. NULL output is never quoted. If * is specified, non-NULL values will be quoted in all columns. This option is allowed only in COPY TO, and only when using CSV format."
-msgstr "يفرض استخدام الاقتباس لجميع القيم غير الفارغة (non-NULL) في كل عمود محدد. لا يُوضع ناتج NULL بين علامتي اقتباس أبدًا. إذا حُدد *، فستوضع القيم غير الفارغة بين علامتي اقتباس في جميع الأعمدة. هذا الخيار مسموح فقط في COPY TO، وفقط عند استخدام تنسيق CSV."
+msgstr "يفرض وضع كل قيمة غير NULL في كل عمود محدد بين علامتي اقتباس. لا تُوضع قيم NULL بين علامتي اقتباس أبدًا. إذا حُدد الرمز *، فستُوضع كل قيمة غير NULL بين علامتي اقتباس في جميع الأعمدة. هذا الخيار مسموح به فقط مع COPY TO وبتنسيق CSV فقط."
 
 #: pgadmin/tools/import_export/static/js/import_export.ui.js:357
 msgid "NOT NULL columns"
@@ -13756,7 +13756,7 @@ msgstr "استعادة (${pgBrowser.Nodes[data._type].label}: ${data.label})"
 
 #: pgadmin/tools/restore/static/js/restore.ui.js:117
 msgid "Only schema"
-msgstr "المخطط فقط"
+msgstr "استعادة تعريفات البنية فقط"
 
 #: pgadmin/tools/restore/static/js/restore.ui.js:347 pgadmin/tools/restore/static/js/restore.ui.js:353 pgadmin/tools/restore/static/js/restore.ui.js:359 pgadmin/tools/restore/static/js/restore.ui.js:365 pgadmin/tools/restore/static/js/restore.ui.js:580
 msgid "Miscellaneous / Behavior"
@@ -13772,7 +13772,7 @@ msgstr "مخصص أو tar"
 
 #: pgadmin/tools/restore/static/js/restore.ui.js:520
 msgid "Clean before restore"
-msgstr "التنظيف قبل الاستعادة"
+msgstr "حذف الكائنات الموجودة التي ستُستعاد"
 
 #: pgadmin/tools/restore/static/js/restore.ui.js:546
 msgid "Single transaction"
@@ -13780,7 +13780,7 @@ msgstr "معاملة واحدة"
 
 #: pgadmin/tools/restore/static/js/restore.ui.js:563
 msgid "No data for failed tables"
-msgstr "بدون بيانات للجداول الفاشلة"
+msgstr "تخطّي بيانات الجداول التي تعذّر إنشاؤها"
 
 #: pgadmin/tools/schema_diff/__init__.py:38
 msgid "Comparing objects..."
@@ -13844,7 +13844,7 @@ msgstr "لا تدعم مقارنة المخططات المقارنة بين خا
 
 #: pgadmin/tools/schema_diff/__init__.py:801
 msgid "Source and Target database server must be of the same major version."
-msgstr "يجب أن يكون خادما قاعدة البيانات المصدر والهدف من الإصدار الرئيسي نفسه."
+msgstr "يجب أن يكون الإصدار الرئيسي لخادم قاعدة البيانات المصدر هو نفسه لخادم قاعدة البيانات الهدف."
 
 #: pgadmin/tools/schema_diff/__init__.py:852
 #, python-brace-format
@@ -13987,7 +13987,7 @@ msgstr "اختيار الهدف"
 
 #: pgadmin/tools/schema_diff/static/js/components/SchemaDiffCompare.jsx:900
 msgid "Source and Target database servers must be of the same major version."
-msgstr "يجب أن تكون خوادم قاعدة البيانات المصدر والهدف من الإصدار الرئيسي نفسه."
+msgstr "يجب أن يكون الإصدار الرئيسي لخادم قاعدة البيانات المصدر هو نفسه لخادم قاعدة البيانات الهدف."
 
 #: pgadmin/tools/schema_diff/static/js/components/SchemaDiffCompare.jsx:901
 msgid "Database Compare:"
@@ -14151,7 +14151,7 @@ msgstr "لا يمكن حفظ البيانات للكائن الحالي."
 
 #: pgadmin/tools/sqleditor/command.py:952
 msgid "Data cannot be saved because the view has changed since the data was loaded; refresh the data and try again."
-msgstr "لا يمكن حفظ البيانات لأن العرض تغيّر منذ تحميل البيانات؛ حدّث البيانات وحاول مرة أخرى."
+msgstr "لا يمكن حفظ البيانات لأن طريقة العرض في قاعدة البيانات تغيّرت منذ تحميل البيانات. حدّث البيانات وحاول مرة أخرى."
 
 #: pgadmin/tools/sqleditor/command.py:1200
 msgid "Resultset is not updatable."
@@ -14191,7 +14191,7 @@ msgstr "تصفية البيانات"
 
 #: pgadmin/tools/sqleditor/static/js/show_view_data.js:65
 msgid "Data filter cannot be empty."
-msgstr "لا يمكن أن تكون تصفية البيانات فارغة."
+msgstr "لا يمكن أن يكون عامل تصفية البيانات فارغًا."
 
 #: pgadmin/tools/sqleditor/static/js/show_view_data.js:86
 msgid "Data Grid Error"
@@ -14399,7 +14399,7 @@ msgstr "أداة استعلام جديدة للاتصال الحالي"
 #: pgadmin/tools/sqleditor/static/js/components/sections/GeometryViewer.jsx:106
 #, python-format
 msgid "%s of %s geometries rendered."
-msgstr "تم عرض %s من %s أشكال هندسية."
+msgstr "تم عرض الأشكال الهندسية (%s من أصل %s)."
 
 #: pgadmin/tools/sqleditor/static/js/components/sections/GeometryViewer.jsx:109
 msgid "3D geometries not rendered."
@@ -14801,7 +14801,7 @@ msgstr "تم تغيير نص الاستعلام. هل تريد حفظ التغي
 
 #: pgadmin/tools/sqleditor/static/js/components/sections/Query.jsx:429
 msgid "Promote to Query Tool"
-msgstr "الترقية إلى أداة الاستعلام"
+msgstr "التبديل إلى وضع أداة الاستعلام"
 
 #: pgadmin/tools/sqleditor/static/js/components/sections/QueryHistory.jsx:178
 msgid "Today - "
@@ -14924,7 +14924,7 @@ msgstr "تم التشغيل بنجاح. إجمالي زمن تشغيل الاس�
 #: pgadmin/tools/sqleditor/static/js/components/sections/ResultSet.jsx:764
 #, python-format
 msgid "%s rows affected."
-msgstr "%s صفوف متأثرة."
+msgstr "عدد الصفوف المتأثرة: %s."
 
 #: pgadmin/tools/sqleditor/static/js/components/sections/ResultSet.jsx:1008 pgadmin/tools/sqleditor/static/js/components/sections/ResultSet.jsx:1218
 msgid "The data has been modified, but not saved. Are you sure you wish to discard the changes?"
@@ -15153,7 +15153,7 @@ msgstr "الصفوف المحددة: %s"
 #: pgadmin/tools/sqleditor/static/js/components/sections/StatusBar.jsx:129
 #, python-format
 msgid "Changes staged: %s"
-msgstr "التغييرات المرحلة: %s"
+msgstr "تغييرات الصفوف المعلّقة: %s"
 
 #: pgadmin/tools/sqleditor/static/js/components/sections/StatusBar.jsx:155
 msgid "EOL Options Menu"
@@ -15234,7 +15234,7 @@ msgstr "إظهار الذاكرة؟"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:121
 msgid "Set auto commit on or off by default in new Query Tool tabs."
-msgstr "تعيين الإيداع التلقائي إلى التشغيل أو الإيقاف افتراضيًا في علامات تبويب أداة الاستعلام الجديدة."
+msgstr "تشغيل تثبيت المعاملات تلقائيًا أو إيقافه افتراضيًا في علامات التبويب الجديدة لأداة الاستعلام."
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:129
 msgid "Set auto rollback on or off by default in new Query Tool tabs."
@@ -15246,7 +15246,7 @@ msgstr "إذا تم التعيين إلى True، فسيتم جلب مجموعة 
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:146
 msgid "Prompt to save unsaved query changes?"
-msgstr "هل تريد المطالبة بحفظ تغييرات الاستعلام غير المحفوظة؟"
+msgstr "هل يُطلب من المستخدم حفظ تغييرات الاستعلام غير المحفوظة؟"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:149
 msgid "Specifies whether or not to prompt the user to save unsaved queries on Query Tool exit."
@@ -15270,7 +15270,7 @@ msgstr "حدد الحد الأقصى لعدد الصفوف التي سيتم ج�
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:182
 msgid "Prompt to save unsaved data changes?"
-msgstr "هل تريد المطالبة بحفظ تغييرات البيانات غير المحفوظة؟"
+msgstr "هل يُطلب من المستخدم حفظ تغييرات البيانات غير المحفوظة؟"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:185
 msgid "Specifies whether or not to prompt the user to save unsaved data on data grid exit."
@@ -15278,11 +15278,11 @@ msgstr "يحدد ما إذا كان سيُطلب من المستخدم حفظ ا
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:192
 msgid "Prompt to commit/rollback active transactions?"
-msgstr "هل تريد المطالبة بإيداع/تراجع المعاملات النشطة؟"
+msgstr "هل يُطلب من المستخدم تثبيت المعاملات النشطة أو التراجع عنها؟"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:196
 msgid "Specifies whether or not to prompt the user to commit or rollback an active transaction on Query Tool exit."
-msgstr "يحدد ما إذا كانت أداة الاستعلام ستطلب من المستخدم تنفيذ المعاملة النشطة أو التراجع عنها عند الخروج منها."
+msgstr "يحدد ما إذا كانت أداة الاستعلام ستطلب من المستخدم تثبيت المعاملة النشطة أو التراجع عنها عند الخروج منها."
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:203
 msgid "Copy SQL from main window to query tool?"
@@ -15350,7 +15350,7 @@ msgstr "Tab"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:301
 msgid "Replace null values with"
-msgstr "استبدال القيم الفارغة (null) بـ"
+msgstr "استبدال قيم NULL بـ"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:303
 msgid "Specifies the string that represents a null value while downloading query results as CSV. You can specify any arbitrary string to represent a null value, with quotes if desired."
@@ -15470,11 +15470,11 @@ msgstr "حفظ تغييرات البيانات"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:531
 msgid "EXPLAIN query"
-msgstr "استعلام EXPLAIN"
+msgstr "تنفيذ EXPLAIN على الاستعلام"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:549
 msgid "EXPLAIN ANALYZE query"
-msgstr "استعلام EXPLAIN ANALYZE"
+msgstr "تنفيذ EXPLAIN ANALYZE على الاستعلام"
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:567
 msgid "Clear query"
@@ -15604,12 +15604,12 @@ msgstr "لا يُدعَم حاليًا إدراج صفوف جديدة في ال�
 #: pgadmin/tools/sqleditor/utils/save_changed_data.py:455
 #, python-format
 msgid "This change was not applied: it would have affected %(actual)s row(s) in the underlying table instead of the %(expected)s expected. The view's apparent primary key does not uniquely identify the affected row(s)."
-msgstr "لم يتم تطبيق هذا التغيير: كان سيؤثر على %(actual)s صف/صفوف في الجدول الأساسي بدلًا من %(expected)s المتوقعة. لا يحدد المفتاح الأساسي الظاهري للعرض الصفوف المتأثرة بشكل فريد."
+msgstr "لم يُطبَّق هذا التغيير لأنه كان سيؤثر في عدد من صفوف الجدول الأساسي قدره %(actual)s، بينما كان العدد المتوقع %(expected)s. لا يحدد المفتاح الأساسي الظاهري للعرض الصفوف المتأثرة تحديدًا فريدًا."
 
 #: pgadmin/tools/sqleditor/utils/save_changed_data.py:468
 #, python-format
 msgid "This change was not applied: it would have affected %(actual)s row(s) in the underlying table instead of the %(expected)s expected. The row(s) may have been changed or deleted by another session, or may no longer be visible through the view; refresh the data and try again."
-msgstr "لم يتم تطبيق هذا التغيير: كان سيؤثر على %(actual)s صف/صفوف في الجدول الأساسي بدلًا من %(expected)s المتوقعة. ربما تم تغيير الصفوف أو حذفها بواسطة جلسة أخرى، أو لم تعد مرئية عبر العرض؛ حدّث البيانات وحاول مرة أخرى."
+msgstr "لم يُطبَّق هذا التغيير لأنه كان سيؤثر في عدد من صفوف الجدول الأساسي قدره %(actual)s، بينما كان العدد المتوقع %(expected)s. ربما عدّلت جلسة أخرى هذه الصفوف أو حذفتها، أو ربما لم تعد تظهر في العرض. حدّث البيانات وحاول مرة أخرى."
 
 #: pgadmin/tools/user_management/PgAdminPermissions.py:52
 msgid "Manage Server"
@@ -15667,7 +15667,7 @@ msgstr "لم يتم العثور على الدور"
 #: pgadmin/tools/user_management/__init__.py:411
 #, python-brace-format
 msgid "To proceed, ensure that all users assigned the '{0}' role have been reassigned."
-msgstr "للمتابعة، تأكد من إعادة تعيين جميع المستخدمين المسندين إلى الدور '{0}'."
+msgstr "للمتابعة، تأكد من إسناد دور آخر إلى كل مستخدم أُسند إليه الدور '{0}'."
 
 #: pgadmin/tools/user_management/__init__.py:569
 msgid "Role name must be unique."
@@ -15906,7 +15906,7 @@ msgstr "لم يتم العثور على الملف '%s'. يُرجى تصحيح �
 #: pgadmin/utils/__init__.py:1184
 #, python-format
 msgid "Configuration for %s servers dumped to %s"
-msgstr "تم تفريغ إعدادات %s خوادم إلى %s"
+msgstr "صُدِّرت إعدادات الخوادم (عددها %s) إلى %s"
 
 #: pgadmin/utils/__init__.py:1200
 msgid "'Servers' attribute not found in the specified file."
@@ -16212,7 +16212,7 @@ msgstr "جارٍ محاولة إعادة الاتصال بخادم قاعدة ا
 
 #: pgadmin/utils/driver/psycopg3/connection.py:1100 pgadmin/utils/driver/psycopg3/connection.py:1719
 msgid "Asynchronous query execution/operation underway."
-msgstr "عملية/تنفيذ استعلام غير متزامن قيد التقدم."
+msgstr "يجري تنفيذ استعلام أو إجراء عملية بصورة غير متزامنة."
 
 #: pgadmin/utils/driver/psycopg3/connection.py:1132 pgadmin/utils/driver/psycopg3/connection.py:1190
 msgid "The query executed did not return any data."
