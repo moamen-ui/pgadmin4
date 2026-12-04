@@ -307,7 +307,7 @@ msgstr "أدخل الرمز"
 
 #: pgadmin/authenticate/mfa/authenticator.py:62
 msgid "User has not registered the Time-based One-Time Password (TOTP) Authenticator for authentication."
-msgstr "لم يسجّل المستخدم مصادقة كلمة المرور لمرة واحدة المعتمدة على الوقت (TOTP) للمصادقة."
+msgstr "لم يسجّل المستخدم أداة المصادقة بكلمات المرور المؤقتة أحادية الاستخدام (TOTP)."
 
 #: pgadmin/authenticate/mfa/authenticator.py:68
 msgid "User does not have valid HASH to generate the OTP."
@@ -456,8 +456,8 @@ msgid ""
 "SMTP Socket error: {error}\n"
 " {pass_error}"
 msgstr ""
-"خطأ منفذ SMTP: {error}\n"
-" {pass_error}"
+"خطأ في مقبس SMTP: `{error}\n"
+" {pass_error}`"
 
 #: pgadmin/browser/__init__.py:105
 #, python-brace-format
@@ -585,7 +585,7 @@ msgstr "التأكيد قبل الإغلاق/إعادة التعيين في مر
 
 #: pgadmin/browser/register_browser_preferences.py:89
 msgid "Confirm before closing or resetting the changes in the properties dialog for an object if the changes are not saved."
-msgstr "التأكيد قبل إغلاق التغييرات في مربع حوار خصائص الكائن أو إعادة تعيينها إذا لم تُحفظ التغييرات."
+msgstr "طلب التأكيد قبل إغلاق مربع حوار خصائص الكائن أو إعادة تعيين التغييرات فيه إذا لم تُحفَظ."
 
 #: pgadmin/browser/register_browser_preferences.py:96
 msgid "Auto-expand sole children"
@@ -898,7 +898,7 @@ msgstr "التفاف الأسطر؟"
 
 #: pgadmin/browser/register_editor_preferences.py:170
 msgid "Specifies whether or not to wrap SQL code in the editor."
-msgstr "يحدد ما إذا كان سيتم التفاف شيفرة SQL في المحرر أم لا."
+msgstr "يحدد ما إذا كان المحرر سيلفّ أسطر شيفرة SQL أم لا."
 
 #: pgadmin/browser/register_editor_preferences.py:176
 msgid "Insert bracket pairs?"
@@ -2941,7 +2941,7 @@ msgstr "تعذر العثور على الدالة في قاعدة البيانا
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/__init__.py:1221
 msgid "Adding a new IN/INOUT/VARIADIC argument to an existing function/procedure is not supported, as PostgreSQL would create a separate, overloaded routine rather than replacing this one. Please create a new function/procedure instead."
-msgstr "إضافة وسيط IN/INOUT/VARIADIC جديد إلى دالة/إجراء موجود غير مدعومة، لأن PostgreSQL سيُنشئ روتينًا منفصلًا مُحمَّلًا بالزيادة بدلًا من استبدال هذا الروتين. يُرجى إنشاء دالة/إجراء جديد بدلًا من ذلك."
+msgstr "لا تُدعَم إضافة وسيط IN/INOUT/VARIADIC جديد إلى دالة أو إجراء موجود، لأن PostgreSQL سينشئ دالة أو إجراءً منفصلًا بالاسم نفسه وبتوقيع مختلف بدلًا من استبدال الموجود. يُرجى إنشاء دالة أو إجراء جديد."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/functions/__init__.py:1229
 msgid "Adding a new OUT argument to an existing function/procedure is not supported, as it would change the shape of the returned row. Please create a new function/procedure instead."
@@ -4619,7 +4619,7 @@ msgstr "With check: "
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/row_security_policies/static/js/row_security_policy.ui.js:101
 msgid "This expression will be used in INSERT and UPDATE queries against the table if row level security is enabled. Only rows for which the expression evaluates to true will be allowed. An error will be thrown if the expression evaluates to false or null for any of the records inserted or any of the records that result from the update."
-msgstr "سيُستخدم هذا التعبير في استعلامات INSERT وUPDATE على الجدول إذا كان أمان مستوى الصف مفعّلًا. ستُسمح فقط الصفوف التي يُقيَّم التعبير لها إلى true. وسيُطلق خطأ إذا قُيِّم التعبير إلى false أو null لأي من السجلات المُدرجة أو أي من السجلات الناتجة عن التحديث."
+msgstr "سيُستخدم هذا التعبير في استعلامات INSERT وUPDATE على الجدول إذا كان أمان مستوى الصف مفعّلًا. لن يُسمح إلا بالصفوف التي يُقيَّم التعبير لها إلى true. وسيُطلق خطأ إذا قُيِّم التعبير إلى false أو null لأي من السجلات المُدرجة أو أي من السجلات الناتجة عن التحديث."
 
 #: pgadmin/browser/server_groups/servers/databases/schemas/tables/rules/__init__.py:463
 msgid "Rule dropped"
@@ -5830,7 +5830,7 @@ msgstr "البث"
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:414
 msgid "Specifies whether to enable streaming of in-progress transactions for this subscription. By default, all transactions are fully decoded on the publisher and only then sent to the subscriber as a whole."
-msgstr "يحدد ما إذا كان سيتم تفعيل بث المعاملات الجارية لهذا الاشتراك. افتراضيًا، تُفكّ ترميز جميع المعاملات بالكامل على الناشر ثم تُرسل إلى المشترك كوحدة واحدة."
+msgstr "يحدد ما إذا كان بث المعاملات الجارية مفعّلًا لهذا الاشتراك. افتراضيًا، يُفكّ ترميز كل معاملة بالكامل لدى الناشر، ثم تُرسل المعاملة كاملةً إلى المشترك."
 
 #: pgadmin/browser/server_groups/servers/databases/subscriptions/static/js/subscription.ui.js:418
 msgid "Binary?"
@@ -12641,7 +12641,7 @@ msgstr "خطأ أثناء تنفيذ الدخول إلى الدالة في جل�
 
 #: pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:1039
 msgid "Error while depositing variable value."
-msgstr "خطأ أثناء إيداع قيمة المتغير."
+msgstr "حدث خطأ أثناء تعيين قيمة المتغير."
 
 #: pgadmin/tools/debugger/static/js/components/DebuggerComponent.jsx:1134
 msgid "Local Variables"
@@ -13211,7 +13211,7 @@ msgstr "قيمة log_verbosity غير صالحة."
 
 #: pgadmin/tools/import_export/__init__.py:547
 msgid "A schema, table or column name must not contain a backslash or null byte."
-msgstr "يجب ألا يحتوي اسم المخطط أو الجدول أو العمود على شرطة مائلة عكسية أو بايت فارغ."
+msgstr "يجب ألا يحتوي اسم المخطط أو الجدول أو العمود على شرطة مائلة عكسية أو بايت صفري (`0x00`)."
 
 #: pgadmin/tools/import_export/__init__.py:571
 msgid "Query is required for query-based export."
@@ -15250,7 +15250,7 @@ msgstr "هل تريد المطالبة بحفظ تغييرات الاستعلا�
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:149
 msgid "Specifies whether or not to prompt the user to save unsaved queries on Query Tool exit."
-msgstr "يحدد ما إذا كان سيتم مطالبة المستخدم بحفظ الاستعلامات غير المحفوظة عند الخروج من أداة الاستعلام."
+msgstr "يحدد ما إذا كانت أداة الاستعلام ستطلب من المستخدم حفظ الاستعلامات غير المحفوظة عند الخروج منها."
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:156
 msgid "Sort View Data results by primary key columns?"
@@ -15274,7 +15274,7 @@ msgstr "هل تريد المطالبة بحفظ تغييرات البيانات 
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:185
 msgid "Specifies whether or not to prompt the user to save unsaved data on data grid exit."
-msgstr "يحدد ما إذا كان سيتم مطالبة المستخدم بحفظ البيانات غير المحفوظة عند الخروج من شبكة البيانات."
+msgstr "يحدد ما إذا كان سيُطلب من المستخدم حفظ البيانات غير المحفوظة عند الخروج من شبكة البيانات."
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:192
 msgid "Prompt to commit/rollback active transactions?"
@@ -15282,7 +15282,7 @@ msgstr "هل تريد المطالبة بإيداع/تراجع المعاملا�
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:196
 msgid "Specifies whether or not to prompt the user to commit or rollback an active transaction on Query Tool exit."
-msgstr "يحدد ما إذا كان سيتم مطالبة المستخدم بإيداع المعاملة النشطة أو التراجع عنها عند الخروج من أداة الاستعلام."
+msgstr "يحدد ما إذا كانت أداة الاستعلام ستطلب من المستخدم تنفيذ المعاملة النشطة أو التراجع عنها عند الخروج منها."
 
 #: pgadmin/tools/sqleditor/utils/query_tool_preferences.py:203
 msgid "Copy SQL from main window to query tool?"
@@ -15599,7 +15599,7 @@ msgstr "أقصى مستوى تكبير لمزوّد البلاط المخصص."
 
 #: pgadmin/tools/sqleditor/utils/save_changed_data.py:77
 msgid "Inserting new rows into a view is not currently supported."
-msgstr "إدراج صفوف جديدة في عرض غير مدعوم حاليًا."
+msgstr "لا يُدعَم حاليًا إدراج صفوف جديدة في العرض."
 
 #: pgadmin/tools/sqleditor/utils/save_changed_data.py:455
 #, python-format
@@ -16029,7 +16029,7 @@ msgstr "تنزيلات الملفات"
 
 #: pgadmin/utils/constants.py:42
 msgid "Not connected to server or connection with the server has been closed."
-msgstr "الخادم غير متصل أو تم إغلاق الاتصال بالخادم."
+msgstr "لا يوجد اتصال بالخادم أو أُغلق الاتصال به."
 
 #: pgadmin/utils/constants.py:57
 msgid "Transaction ID not found in the session."
